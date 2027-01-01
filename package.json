@@ -4,6 +4,7 @@
   "displayName": "LegendForgeX InternalBridge",
   "description": "This lib will help expose internal APIs of unity engine",
   "unity": "2019.1",
+  "license": "MIT",
   "dependencies": {
 
 	}
