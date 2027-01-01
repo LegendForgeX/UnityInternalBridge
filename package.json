@@ -1,0 +1,12 @@
+{
+  "name": "com.github.legendforgex.internalbridge",
+  "version": "0.0.1",
+  "displayName": "LegendForgeX InternalBridge",
+  "description": "This lib will help expose internal APIs of unity engine",
+  "unity": "2019.1",
+  "dependencies": {
+
+	}
+
+
+}
